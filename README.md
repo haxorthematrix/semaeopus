@@ -184,6 +184,8 @@ The satellite and the operator ground station are the same hardware:
 an ESP32-2432S028R "Cheap Yellow Display" with a CC1101 reached through
 its microSD slot. Full build, wiring and flashing guide:
 [`hardware/cyd-build.md`](hardware/cyd-build.md).
+Optional PCBs replace the jumper wiring:
+[`hardware/pcb/`](hardware/pcb/README.md).
 
 | # | Part                                                  | Role                               | Qty per node | Approx $ |
 |---|-------------------------------------------------------|------------------------------------|-----|---------:|

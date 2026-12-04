@@ -28,6 +28,10 @@ Per CYD node (about US$30):
 For the attacker: a Raspberry Pi Pico, a 915 MHz CC1101 and jumpers.
 A HackRF One covers the spectrum and jamming lessons.
 
+**PCB option:** instead of the sniffer and jumpers, two small boards plug
+the CC1101 into the CYD's SD slot and onto the Pico. Gerbers, ordering
+and assembly: [`pcb/README.md`](pcb/README.md).
+
 ## Wiring
 
 ### CYD ↔ CC1101 (both CYDs, identical)
